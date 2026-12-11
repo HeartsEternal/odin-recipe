@@ -1,0 +1,26 @@
+* {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+    background-color: gray;
+}
+
+h1 {
+    text-align: center;
+}
+
+img {
+    display: block;
+    height: auto;
+    width: 300px;
+    margin: auto;
+}
+
+p {
+    background-color: white;
+    text-align: center;
+}
+
+.Home {
+    display: block;
+    text-align: center;
+}
